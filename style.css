@@ -1,0 +1,63 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background: #058bd8;
+    padding: 15px;
+}
+
+nav a {
+    color: rgb(239, 251, 6);
+    margin-right: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    padding: 60px;
+    text-align: center;
+}
+
+.content {
+    padding: 40px;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+}
+
+.gallery .item {
+    background: #058bd8;
+    padding: 20px;
+    width: 150px;
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+}
+
+.gallery .item {
+    background: #058bd8;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
